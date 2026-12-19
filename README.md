@@ -3,9 +3,9 @@
 **DevOps Engineer · CI/CD, Kubernetes & Release Engineering**  
 Belgrade, Serbia · Open to remote roles · [LinkedIn](https://www.linkedin.com/in/maksim-evsevev/)
 
-I build and troubleshoot CI/CD pipelines for a banking product with 94 microservices. My work covers test and load-testing environments, from publishing container images to deploying services with Helm on OpenShift.
+I automate releases for banking applications with Jenkins, GitLab CI and TeamCity. I work on test and load-testing environments, from publishing container images to troubleshooting Helm deployments on OpenShift.
 
-I use Jenkins, GitLab CI/CD and TeamCity at work. In my own projects, I explore how automated checks can catch failures in data pipelines and AI tools.
+My projects below explore three engineering questions about alert delivery, model validation and human review.
 
 ## Selected projects
 
